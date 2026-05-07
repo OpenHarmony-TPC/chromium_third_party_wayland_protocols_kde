@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "Plasma Wayland Protocols",
+        "License": "LGPL-2.1-or-later;MIT-CMU;MIT;BSD-3-Clause",
+        "License File": "LICENSES/LGPL-2.1-or-later.txt;LICENSES/MIT-CMU.txt;LICENSES/MIT.txt;LICENSES/BSD-3-Clause.txt",
+        "Version Number": "0b07950714b3a36c9b9f71fc025fc7783e82926e",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/KDE/plasma-wayland-protocols.git@0b07950714b3a36c9b9f71fc025fc7783e82926e",
+        "Description": "Plasma桌面环境的非标准Wayland协议"
+    }
+]
